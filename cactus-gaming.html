@@ -44,6 +44,48 @@ a{color:#EDEDF2}a:hover{color:#F4B733}
 .lr-lang button{min-width:38px;padding:0 9px;min-height:34px}
 .lr-logo{padding-right:6px}
 }
+.lr-pill{padding:7px 18px;border-radius:999px;border:1.5px solid rgb(228,228,236);font-family:'Unbounded',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em}
+.lr-pill-f{background:#F4B733;border-color:#F4B733;color:#1E2E18}
+.lr-dt{font-size:13px;letter-spacing:.2em;color:#B5B5C2}
+.lr-tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.lr-tl li{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:16px;background:#14141A;border:1px solid rgba(237,237,242,.1)}
+.lr-tl li:last-child{border-color:rgba(244,183,51,.45)}
+.lr-tl-d{font-size:13px;letter-spacing:.16em;color:#F4B733;font-variant-numeric:tabular-nums}
+.lr-tl strong{font-weight:500;font-size:18px}
+.lr-tl-t{font-weight:300;color:#C4C4CF}
+.lr-sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:32px;border-bottom:1px solid rgba(237,237,242,.2);padding-bottom:20px}
+.lr-sec-h p{margin:0;max-width:560px;font-weight:300;color:#C4C4CF}
+.lr-h2{margin:0;font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(28px,3.4vw,48px);letter-spacing:-.02em;text-wrap:balance}
+.lr-shot-v{display:block;width:100%;height:auto;aspect-ratio:1120/700;object-fit:cover;border-radius:16px;border:1px solid rgba(237,237,242,.12);background:#14141A;margin-bottom:24px}
+.lr-row{display:flex;flex-wrap:wrap;gap:20px 64px;padding:48px 0;border-top:1px solid rgba(237,237,242,.12)}
+.lr-lab{flex:0 0 220px;margin:0;font-size:13px;letter-spacing:.3em;color:#C4C4CF}
+.lr-body{flex:1 1 520px;min-width:0;max-width:780px}
+.lr-body p{margin:0 0 16px;font-weight:300;color:#C4C4CF}
+.lr-body p:last-child{margin-bottom:0}
+.lr-body p.lr-lead{font-weight:400;color:#EDEDF2;font-size:clamp(22px,2.3vw,30px);line-height:1.28;letter-spacing:-.015em;text-wrap:balance}
+.lr-steps{margin:24px 0 0;padding:0;list-style:none;counter-reset:st;display:grid;gap:12px}
+.lr-steps li{counter-increment:st;display:flex;gap:16px;align-items:baseline;font-weight:300;color:#D7D7E0}
+.lr-steps li::before{content:counter(st);flex:0 0 28px;height:28px;border-radius:50%;border:1px solid rgba(244,183,51,.6);color:#F4B733;font-size:13px;font-weight:600;display:inline-flex;align-items:center;justify-content:center}
+.lr-front{padding:72px 0 24px;border-top:1px solid rgba(237,237,242,.12)}
+.lr-front-h{display:flex;align-items:baseline;gap:20px;margin-bottom:28px}
+.lr-front-h h3{margin:0;font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,36px);letter-spacing:-.02em}
+.lr-num{font-family:'Unbounded',sans-serif;font-weight:600;font-size:15px;color:#F4B733;letter-spacing:.1em}
+.lr-pd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-bottom:24px}
+.lr-pd>div,.lr-note{padding:24px;border-radius:16px;background:#14141A;border:1px solid rgba(237,237,242,.1)}
+.lr-pd p,.lr-note p{margin:0;font-weight:300;color:#D7D7E0}
+.lr-k{font-size:12px !important;letter-spacing:.24em;color:#F4B733 !important;font-weight:600 !important;margin:0 0 10px !important}
+.lr-note{margin-top:16px;border-color:rgba(244,183,51,.35)}
+.lr-fig{margin:0 0 16px}
+.lr-fig img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(237,237,242,.12);background:#14141A}
+.lr-fig figcaption,.lr-cap{margin:10px 0 0;font-size:14px;color:#B5B5C2}
+.lr-g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.lr-g2 .lr-fig{margin:0}
+.lr-also{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.lr-also figure{margin:0}
+.lr-also img,.lr-also video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:#14141A}
+.lr-also .lr-wide{grid-column:1/-1}
+.lr-also .lr-wide img{aspect-ratio:auto;height:auto;object-fit:contain;border:1px solid rgba(237,237,242,.12)}
+.lr-also figcaption{margin:10px 0 0;font-size:14px;color:#B5B5C2}
 </style>
 <style>sc-if{display:contents}img,video{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}:root{--lr-spot:rgba(255,255,255,.16);--lr-spot-edge:rgba(255,255,255,.7)}.lr-spot{position:relative;isolation:isolate}.lr-spot::before,.lr-spot::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .35s ease}.lr-spot::before{background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),var(--lr-spot),transparent 70%)}.lr-spot::after{padding:1px;background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),var(--lr-spot-edge),transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}.lr-spot:hover::before,.lr-spot:hover::after{opacity:1}.lr-gal.lr-focus img,.lr-gal.lr-focus video{filter:grayscale(calc(1 - var(--p,0)));transition:filter .25s linear,transform .6s ease}.lr-gal.lr-focus a:hover img,.lr-gal.lr-focus a:hover video,.lr-gal.lr-focus a:focus-visible img,.lr-gal.lr-focus a:focus-visible video{filter:grayscale(0)}.lr-mag{transition:translate .5s cubic-bezier(.2,.8,.2,1)}.lr-mag.lr-mag-live{transition:translate .12s linear}@media (prefers-reduced-motion:reduce){.lr-spot::before,.lr-spot::after,.lr-mag{transition:none}}</style>
 </head>
@@ -66,98 +108,137 @@ a{color:#EDEDF2}a:hover{color:#F4B733}
 </div></header>
 
 <!-- HERO -->
-<section style="max-width: 1360px; margin: 0 auto; padding: 96px 24px 56px">
-<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px"><span style="padding: 7px 18px; border-radius: 999px; background: rgb(244, 183, 51); color: rgb(30, 46, 24); font-family: Unbounded, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.16em"><span class="pt">PROJETO</span><span class="en">PROJECT</span></span><span style="padding: 7px 18px; border-radius: 999px; border: 1.5px solid rgb(228, 228, 236); font-family: Unbounded, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.16em">PRODUCT DESIGN — UX/UI</span></div>
+<section style="max-width: 1360px; margin: 0 auto; padding: 96px 24px 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px"><span class="lr-pill lr-pill-f"><span class="pt">PROJETO</span><span class="en">PROJECT</span></span><span class="lr-pill">PRODUCT DESIGN — UX/UI</span></div>
 <h1 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: clamp(26px, 8.3vw, 120px); line-height: 0.9; letter-spacing: -0.03em">CACTUS GAMING</h1>
 <div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end">
-<p style="margin: 0; flex: 1 1 420px; max-width: 620px; font-size: clamp(20px, 2vw, 26px); line-height: 1.4; font-weight: 300; color: #D7D7E0"><span class="pt">Plataforma brasileira white label de iGaming, com sede em Belo Horizonte e foco no Brasil e na América Latina. Atuei no produto e na comunicação da marca, do redesign do backoffice ao site, campanhas, e-mails e eventos.</span><span class="en">A Brazilian white-label iGaming platform, headquartered in Belo Horizonte and focused on Brazil and Latin America. I worked on the brand's product and communication, from the backoffice redesign to the website, campaigns, emails and events.</span></p>
-<dl style="flex: 1 1 360px; max-width: 520px; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 32px; border-top: 1px solid rgba(237,237,242,0.2); padding-top: 20px">
-<div><dt style="font-size: 13px; letter-spacing: 0.2em; color: #B5B5C2"><span class="pt">PAPEL</span><span class="en">ROLE</span></dt><dd style="margin: 6px 0 0">UX/UI Marketing Designer → Product Designer</dd></div>
-<div><dt style="font-size: 13px; letter-spacing: 0.2em; color: #B5B5C2"><span class="pt">MERCADO</span><span class="en">MARKET</span></dt><dd style="margin: 6px 0 0">iGaming · B2B</dd></div>
-<div><dt style="font-size: 13px; letter-spacing: 0.2em; color: #B5B5C2"><span class="pt">ENTREGAS</span><span class="en">DELIVERABLES</span></dt><dd style="margin: 6px 0 0"><span class="pt">Backoffice, site, e-mail marketing, newsletter, impressos, eventos</span><span class="en">Backoffice, website, email marketing, newsletter, print, events</span></dd></div>
-<div><dt style="font-size: 13px; letter-spacing: 0.2em; color: #B5B5C2"><span class="pt">PERÍODO</span><span class="en">PERIOD</span></dt><dd style="margin: 6px 0 0"><span class="pt">2024 — atual</span><span class="en">2024 — present</span></dd></div>
+<p style="margin: 0; flex: 1 1 min(100%, 420px); min-width: 0; max-width: 620px; font-size: clamp(20px, 2vw, 26px); line-height: 1.4; font-weight: 300; color: #D7D7E0"><span class="pt">Plataforma brasileira white label de iGaming. Entrei pelo marketing e passei para o produto: em um ano e meio, fui do site e das campanhas ao novo backoffice usado pelos operadores.</span><span class="en">A Brazilian white-label iGaming platform. I joined through marketing and moved into product: in a year and a half, I went from the website and campaigns to the new backoffice used by operators.</span></p>
+<dl style="flex: 1 1 min(100%, 360px); min-width: 0; max-width: 520px; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); gap: 20px 32px; border-top: 1px solid rgba(237,237,242,0.2); padding-top: 20px">
+<div><dt class="lr-dt"><span class="pt">PAPEL</span><span class="en">ROLE</span></dt><dd style="margin: 6px 0 0">UX/UI Marketing Designer → Product Designer</dd></div>
+<div><dt class="lr-dt"><span class="pt">MERCADO</span><span class="en">MARKET</span></dt><dd style="margin: 6px 0 0">iGaming · B2B</dd></div>
+<div><dt class="lr-dt"><span class="pt">ESCOPO</span><span class="en">SCOPE</span></dt><dd style="margin: 6px 0 0"><span class="pt">Backoffice, site, campanhas e eventos</span><span class="en">Backoffice, website, campaigns and events</span></dd></div>
+<div><dt class="lr-dt"><span class="pt">PERÍODO</span><span class="en">PERIOD</span></dt><dd style="margin: 6px 0 0"><span class="pt">mai 2025 — out 2026</span><span class="en">May 2025 — Oct 2026</span></dd></div>
 </dl>
 </div>
+<ol class="lr-tl" aria-label="Trajetória na Cactus / Path at Cactus">
+<li><span class="lr-tl-d"><span class="pt">mai 2025 — mai 2026</span><span class="en">May 2025 — May 2026</span></span><strong>UX/UI Marketing Designer</strong><span class="lr-tl-t"><span class="pt">Site, e-mails, newsletter, impressos e eventos.</span><span class="en">Website, emails, newsletter, print and events.</span></span></li>
+<li><span class="lr-tl-d"><span class="pt">mai 2026 — out 2026</span><span class="en">May 2026 — Oct 2026</span></span><strong>Product Designer</strong><span class="lr-tl-t"><span class="pt">Backoffice v2: login, financeiro, usuários e perfis.</span><span class="en">Backoffice v2: sign-in, finance, users and profiles.</span></span></li>
+</ol>
 </section>
 
-<!-- DESTAQUE: REDESIGN DO BACKOFFICE -->
-<section id="backoffice" aria-label="Redesign do Backoffice" style="max-width: 1360px; margin: 0 auto; padding: 24px 24px 40px; scroll-margin-top: 96px">
-<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px"><span style="padding: 7px 18px; border-radius: 999px; font-family: Unbounded, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.16em; background: rgb(244, 183, 51); color: rgb(30, 46, 24)"><span class="pt">DESTAQUE</span><span class="en">HIGHLIGHT</span></span><span style="padding: 7px 18px; border-radius: 999px; font-family: Unbounded, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.16em; border: 1.5px solid rgb(228, 228, 236)">PRODUCT DESIGN</span></div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: 32px; border-bottom: 1px solid rgba(237,237,242,0.2); padding-bottom: 20px">
-<h2 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 48px); letter-spacing: -0.02em"><span class="pt">Redesign do Backoffice</span><span class="en">Backoffice redesign</span></h2>
-<p style="margin: 0; max-width: 520px; font-weight: 300; color: #C4C4CF"><span class="pt">Um dos projetos mais importantes que fiz na Cactus: redesenhar o backoffice da plataforma para reunir operação, dados e ferramentas num só lugar.</span><span class="en">One of my most important projects at Cactus: redesigning the platform’s backoffice to bring operations, data and tools together in one place.</span></p>
+<!-- CASE: BACKOFFICE V2 -->
+<section id="backoffice" aria-label="Backoffice v2" style="max-width: 1360px; margin: 0 auto; padding: 56px 24px 40px; scroll-margin-top: 96px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px"><span class="lr-pill lr-pill-f"><span class="pt">CASE PRINCIPAL</span><span class="en">MAIN CASE</span></span><span class="lr-pill">PRODUCT DESIGN</span></div>
+<div class="lr-sec-h">
+<h2 class="lr-h2">Backoffice v2</h2>
+<p><span class="pt">Redesenhei três frentes do novo backoffice da Cactus: o login com verificação de identidade, os relatórios financeiros e a gestão de usuários e permissões, entregues como protótipos funcionais em código.</span><span class="en">I redesigned three areas of the new Cactus backoffice: sign-in with identity verification, financial reports, and user and permission management, delivered as working prototypes in code.</span></p>
 </div>
-<video src="assets/e32cca2bfce4c686822f000f8de8947d.mp4" poster="assets/6d49227d1aa7a68daa04edde1f921839.jpg" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-label="Tela de login do novo backoffice da Cactus, com prévia dos dashboards" style="display: block; width: 100%; height: auto; aspect-ratio: 1120 / 700; object-fit: cover; border-radius: 16px; border: 1px solid rgba(237,237,242,0.12); background: #14141A"></video>
-<div class="lr-bo-pts">
-<div><p style="margin: 0 0 8px; font-weight: 500; font-size: 19px"><span class="pt">Acesso único</span><span class="en">Single sign-in</span></p><p style="margin: 0; font-weight: 300; color: #C4C4CF"><span class="pt">Login com e-mail ou CPF numa tela clara e direta, que já apresenta o que o backoffice entrega.</span><span class="en">Sign in with email or CPF on a clear, direct screen that already shows what the backoffice delivers.</span></p></div>
-<div><p style="margin: 0 0 8px; font-weight: 500; font-size: 19px"><span class="pt">Dados em primeiro plano</span><span class="en">Data up front</span></p><p style="margin: 0; font-weight: 300; color: #C4C4CF"><span class="pt">Dashboards com indicadores como depósitos, novos usuários, investimento total e LTV/CAC.</span><span class="en">Dashboards with metrics such as deposits, new users, total investment and LTV/CAC.</span></p></div>
-<div><p style="margin: 0 0 8px; font-weight: 500; font-size: 19px"><span class="pt">Tudo num só lugar</span><span class="en">All in one place</span></p><p style="margin: 0; font-weight: 300; color: #C4C4CF"><span class="pt">Operação, dados e ferramentas unificados numa só experiência, com a identidade visual da Cactus.</span><span class="en">Operations, data and tools unified in a single experience, with the Cactus visual identity.</span></p></div>
+<video src="assets/e32cca2bfce4c686822f000f8de8947d.mp4" poster="assets/6d49227d1aa7a68daa04edde1f921839.jpg" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-label="Tela de login do novo backoffice da Cactus, com prévia dos dashboards" class="lr-shot-v"></video>
+
+<div class="lr-row">
+<p class="lr-lab"><span class="pt">CONTEXTO</span><span class="en">CONTEXT</span></p>
+<div class="lr-body">
+<p class="lr-lead"><span class="pt">O backoffice antigo era uma única tela com um grande painel de cards: muita informação e pouca clareza.</span><span class="en">The old backoffice was a single screen with one large panel of cards: lots of information, little clarity.</span></p>
+<p><span class="pt">Com a regulamentação das apostas no Brasil, a Cactus começou a construir a versão 2: um backoffice multimarca para os operadores, com novas exigências de segurança e compliance.</span><span class="en">With the regulation of betting in Brazil, Cactus started building version 2: a multi-brand backoffice for operators, with new security and compliance requirements.</span></p>
+</div>
+</div>
+
+<div class="lr-row">
+<p class="lr-lab"><span class="pt">TIME E PROCESSO</span><span class="en">TEAM AND PROCESS</span></p>
+<div class="lr-body">
+<p><span class="pt">Trabalhei no time de design de produto, com o líder de design e outra Product Designer, além do apoio pontual de mais dois designers. Toda semana os projetos passavam por uma design critique, em que todo o time contribuía.</span><span class="en">I worked on the product design team with the design lead and another Product Designer, plus occasional support from two more designers. Every week, projects went through a design critique where the whole team contributed.</span></p>
+<ol class="lr-steps">
+<li><span class="pt">O PM escrevia o PRD, o documento que define o que será construído.</span><span class="en">The PM wrote the PRD, the document that defines what will be built.</span></li>
+<li><span class="pt">Eu lia, validava os pontos e levava as dúvidas de volta ao PM.</span><span class="en">I read it, validated the details and took open questions back to the PM.</span></li>
+<li><span class="pt">Desenhava e prototipava com Claude Code no VS Code, no mesmo repositório da engenharia.</span><span class="en">I designed and prototyped with Claude Code in VS Code, in the same repository as engineering.</span></li>
+</ol>
+</div>
+</div>
+
+<div class="lr-row">
+<p class="lr-lab"><span class="pt">DECISÃO</span><span class="en">DECISION</span></p>
+<div class="lr-body">
+<p class="lr-lead"><span class="pt">Trocamos o handoff pelo Figma por protótipos navegáveis, versionados direto no Git.</span><span class="en">We replaced the Figma handoff with navigable prototypes, versioned directly in Git.</span></p>
+<p><span class="pt">O prazo era curto e o time de front-end precisava de algo mais próximo do produto. Com o Claude Code, eu estruturava a lógica e os fluxos em código, sem desenhar antes cada tela estática no Figma. Cada protótipo ficava numa branch própria, no ambiente em que a engenharia já trabalhava.</span><span class="en">The timeline was tight and the front-end team needed something closer to the product. With Claude Code, I structured the logic and flows in code, without first drawing every static screen in Figma. Each prototype lived in its own branch, in the environment engineering already worked in.</span></p>
+<p><span class="pt">Num sistema cheio de regras de compliance, estados de interface e níveis de acesso, testar o comportamento real diz muito mais do que avaliar telas paradas. Eu não tinha permissão de deploy, então a homologação e a subida para produção ficavam com os desenvolvedores.</span><span class="en">In a system full of compliance rules, interface states and access levels, testing real behavior says far more than reviewing static screens. I had no deploy permission, so QA and release to production stayed with the developers.</span></p>
+</div>
+</div>
+
+<!-- FRENTE 1 -->
+<div class="lr-front">
+<div class="lr-front-h"><span class="lr-num">01</span><h3><span class="pt">Login com KYC e 2FA</span><span class="en">Sign-in with KYC and 2FA</span></h3></div>
+<div class="lr-pd">
+<div><p class="lr-k"><span class="pt">PROBLEMA</span><span class="en">PROBLEM</span></p><p><span class="pt">No mercado regulado, todo acesso exige verificação de identidade (KYC), e a tela antiga não previa isso.</span><span class="en">In the regulated market, every access requires identity verification (KYC), and the old screen didn't support it.</span></p></div>
+<div><p class="lr-k"><span class="pt">O QUE FIZ</span><span class="en">WHAT I DID</span></p><p><span class="pt">Redesenhei os fluxos de entrada para incluir a verificação de identidade e a configuração da autenticação em dois fatores (2FA), integradas a um provedor de KYC. Os casos de uso ficavam dentro do próprio protótipo, para orientar os testes.</span><span class="en">I redesigned the entry flows to include identity verification and two-factor authentication (2FA) setup, integrated with a KYC provider. Use cases lived inside the prototype itself to guide testing.</span></p></div>
+</div>
+<figure class="lr-fig"><img src="assets/bo-login-casos.jpg" alt="Protótipo do login com o painel de casos de uso: login e senha, primeiro acesso e recuperação de senha" loading="lazy" width="1800" height="981"><figcaption><span class="pt">Painel de casos de uso no protótipo, com os três fluxos de teste do login. Dados de teste ocultos.</span><span class="en">Use-case panel in the prototype, with the three sign-in test flows. Test data hidden.</span></figcaption></figure>
+</div>
+
+<!-- FRENTE 2 -->
+<div class="lr-front">
+<div class="lr-front-h"><span class="lr-num">02</span><h3><span class="pt">Relatórios financeiros</span><span class="en">Financial reports</span></h3></div>
+<div class="lr-pd">
+<div><p class="lr-k"><span class="pt">PROBLEMA</span><span class="en">PROBLEM</span></p><p><span class="pt">Para ver uma transação e saber de qual jogador ela era, o usuário fazia duas jornadas separadas, em Usuários e em Relatórios, com duas abas abertas ao mesmo tempo.</span><span class="en">To see a transaction and know which player it belonged to, users went through two separate journeys, in Users and in Reports, with two tabs open at once.</span></p></div>
+<div><p class="lr-k"><span class="pt">O QUE FIZ</span><span class="en">WHAT I DID</span></p><p><span class="pt">Juntei as duas jornadas numa página só, com dois cards simples. A partir de cada transação, o usuário vê os dados financeiros e também o jogador, sem trocar de tela.</span><span class="en">I merged both journeys into a single page with two simple cards. From each transaction, users see the financial data and the player too, without switching screens.</span></p></div>
+</div>
+<figure class="lr-fig"><img src="assets/bo-fin-metricas.jpg" alt="Tela Financeiro com filtro de período e as métricas GGR, NET e Turnover" loading="lazy" width="1800" height="950"></figure>
+<div class="lr-g2">
+<figure class="lr-fig"><img src="assets/bo-fin-vertical.jpg" alt="NGR por vertical, comparando Cassino e Esportes" loading="lazy" width="1800" height="988"></figure>
+<figure class="lr-fig"><img src="assets/bo-fin-bonus.jpg" alt="Conversão de bônus: concedido, convertido, disponível e expirado" loading="lazy" width="1800" height="978"></figure>
+</div>
+<p class="lr-cap"><span class="pt">Todos os valores são dados fictícios do protótipo.</span><span class="en">All values are mock prototype data.</span></p>
+</div>
+
+<!-- FRENTE 3 -->
+<div class="lr-front">
+<div class="lr-front-h"><span class="lr-num">03</span><h3><span class="pt">Usuários e perfis</span><span class="en">Users and profiles</span></h3></div>
+<div class="lr-pd">
+<div><p class="lr-k"><span class="pt">PROBLEMA</span><span class="en">PROBLEM</span></p><p><span class="pt">A tela existia, mas não tinha função. E a falta de controle de acesso já tinha causado um incidente de segurança grave.</span><span class="en">The screen existed but did nothing. And the lack of access control had already caused a serious security incident.</span></p></div>
+<div><p class="lr-k"><span class="pt">O QUE FIZ</span><span class="en">WHAT I DID</span></p><p><span class="pt">Transformei a tela num espaço de administração, com perfis de acesso e permissões separadas por funcionalidade. Cada pessoa passa a ter acesso só ao que o trabalho dela exige.</span><span class="en">I turned it into an admin space, with access profiles and permissions split by feature. Each person only gets access to what their work requires.</span></p></div>
+</div>
+<figure class="lr-fig"><img src="assets/bo-users-permissoes.jpg" alt="Painel Novo perfil com permissões por funcionalidade: provedores, financeiro, jogadores e marketing" loading="lazy" width="1800" height="898"></figure>
+<div class="lr-g2">
+<figure class="lr-fig"><img src="assets/bo-users-lista.jpg" alt="Lista de usuários com perfil, status e último acesso" loading="lazy" width="1800" height="898"></figure>
+<figure class="lr-fig"><img src="assets/bo-users-perfis.jpg" alt="Tabela de perfis de acesso com módulos e número de funcionalidades" loading="lazy" width="1800" height="897"></figure>
+</div>
+<div class="lr-note">
+<p class="lr-k"><span class="pt">O QUE O TESTE REVELOU</span><span class="en">WHAT TESTING REVEALED</span></p>
+<p><span class="pt">Ao rodar o fluxo em código com dados simulados, percebi que algumas combinações de acesso criavam estados contraditórios: um perfil intermediário via botões que não podia usar, ou caía em telas sem saída. Numa sequência de telas no Figma isso passaria despercebido. No protótipo, apareceu nos primeiros testes, e ajustei a lógica antes do handoff.</span><span class="en">Running the flow in code with mock data, I noticed some access combinations created contradictory states: an intermediate profile saw buttons it couldn't use, or landed on dead-end screens. In a sequence of Figma screens this would have gone unnoticed. In the prototype it surfaced in the first tests, and I fixed the logic before handoff.</span></p>
+</div>
+</div>
+
+<div class="lr-row">
+<p class="lr-lab"><span class="pt">RESULTADO</span><span class="en">OUTCOME</span></p>
+<div class="lr-body">
+<p class="lr-lead"><span class="pt">Três frentes entregues direto em código, cada uma na sua branch, com fluxo funcional, dados fictícios e casos de uso mapeados.</span><span class="en">Three areas delivered directly in code, each in its own branch, with working flows, mock data and mapped use cases.</span></p>
+<p><span class="pt">Com as novas regras para o mercado de apostas no Brasil, a empresa encerrou a operação antes de todas as frentes irem ao ar. O código ficou organizado no repositório, pronto para uso.</span><span class="en">With new rules for Brazil's betting market, the company shut down its operation before every area went live. The code was left organized in the repository, ready to use.</span></p>
+</div>
+</div>
+
+<div class="lr-row">
+<p class="lr-lab"><span class="pt">APRENDIZADO</span><span class="en">LEARNINGS</span></p>
+<div class="lr-body">
+<p class="lr-lead"><span class="pt">O protótipo em código mostra na hora as lacunas de lógica e de estado que uma tela estática esconde.</span><span class="en">A prototype in code instantly exposes the logic and state gaps a static screen hides.</span></p>
+<p><span class="pt">No Figma, a gente desenha o caminho ideal. Rodando no navegador, aparecem as transições, os estados vazios, as mensagens de erro e as validações condicionais. A conversa com o desenvolvimento também mudou: deixamos de discutir pixels e passamos a validar comportamento, usabilidade e regras de negócio no mesmo ambiente.</span><span class="en">In Figma, we design the ideal path. Running in the browser, transitions, empty states, error messages and conditional validations show up. The conversation with developers changed too: we stopped debating pixels and started validating behavior, usability and business rules in the same environment.</span></p>
+<p><span class="pt">Hoje, eu alinharia com a engenharia, desde o primeiro dia, a arquitetura de componentes e os padrões do repositório, para o protótipo nascer ainda mais perto do que vai para produção. Também documentaria antes os cenários de teste e as regras de cada módulo, e levaria usuários reais mais cedo para a versão navegável.</span><span class="en">Today, I'd align component architecture and repository standards with engineering from day one, so the prototype starts even closer to what ships. I'd also document test scenarios and each module's rules earlier, and bring real users into the navigable version sooner.</span></p>
+</div>
 </div>
 </section>
 
-<!-- CONTEXTO -->
-<section style="max-width: 1360px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="display: flex; flex-wrap: wrap; gap: 32px 64px">
-<p style="margin: 0; flex: 0 0 220px; font-size: 13px; letter-spacing: 0.3em; color: #C4C4CF"><span class="pt">CONTEXTO</span><span class="en">CONTEXT</span></p>
-<div style="flex: 1 1 520px; min-width: 0; max-width: 760px">
-<p style="margin: 0 0 20px; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.25; letter-spacing: -0.02em"><span class="pt">Uma marca de tecnologia que precisava falar com operadores de apostas de forma clara, confiável e <em style="font-weight: 300; font-style: italic; color: #F4B733">memorável.</em></span><span class="en">A tech brand that needed to speak to betting operators in a way that was clear, trustworthy and <em style="font-weight: 300; font-style: italic; color: #F4B733">memorable.</em></span></p>
-
-<p style="margin: 0; font-weight: 300; color: #C4C4CF"><span class="pt">Meu trabalho foi traduzir esses objetivos em peças e interfaces consistentes: o redesign do backoffice, o site, as campanhas de e-mail, a newsletter, os materiais impressos e a presença da marca em eventos, sempre conectando marketing e produto.</span><span class="en">My job was to turn those goals into consistent pieces and interfaces: the backoffice redesign, the website, email campaigns, the newsletter, printed materials and the brand's presence at events, always connecting marketing and product.</span></p>
+<!-- TAMBÉM NA CACTUS -->
+<section aria-label="Também na Cactus" style="max-width: 1360px; margin: 0 auto; padding: 96px 24px 40px">
+<div class="lr-sec-h">
+<h2 class="lr-h2"><span class="pt">Também na Cactus</span><span class="en">Also at Cactus</span></h2>
+<p><span class="pt">Antes do produto, um ano como UX/UI Marketing Designer, levando a marca do site às campanhas, aos impressos e aos eventos.</span><span class="en">Before product, a year as UX/UI Marketing Designer, taking the brand from the website to campaigns, print and events.</span></p>
 </div>
-</div>
-</section>
-
-
-<!-- IMAGEM DO SITE -->
-<section aria-label="Site da Cactus Gaming" style="max-width: 1360px; margin: 0 auto; padding: 80px 24px 40px">
-<img src="assets/cf374f255cf77193dcd9e0038c750c5a.png" alt="Página inicial do site da Cactus Gaming: Solução All-in-One para operações de iGaming" style="display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(237,237,242,0.12)">
-</section>
-
-<!-- E-MAIL E NEWSLETTER -->
-<section style="max-width: 1360px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px; border-bottom: 1px solid rgba(237,237,242,0.2); padding-bottom: 20px">
-<h2 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 48px); letter-spacing: -0.02em"><span class="pt">E-mail marketing &amp; newsletter</span><span class="en">Email marketing &amp; newsletter</span></h2>
-<p style="margin: 0; max-width: 440px; font-weight: 300; color: #C4C4CF"><span class="pt">Comunicados de produto, como o #TechUpdate do Fallback automático de depósitos, e a newsletter mensal Cactus Connection.</span><span class="en">Product announcements, like the #TechUpdate on automatic deposit fallback, and the monthly Cactus Connection newsletter.</span></p>
-</div>
-<img src="assets/04c1ad38fb51ff62be5f405356510efb.png" alt="Arte principal do Fallback automático de depósitos: mão robótica segurando um celular" style="display: block; width: 100%; height: auto; max-height: 720px; object-fit: cover; border-radius: 16px; margin-bottom: 16px; background: #14141A">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; align-items: start">
-<div style="padding: 24px; border-radius: 16px; background: #14141A; border: 1px solid rgba(237,237,242,0.1)">
-<img src="assets/e7fdab67fd148726c0e035f299acf8a6.png" alt="E-mail TechUpdate sobre o Fallback automático de depósitos" style="display: block; width: 100%; max-width: 380px; height: auto; margin: 0 auto; border-radius: 8px">
-<p style="margin: 16px 0 0; font-size: 14px; color: #B5B5C2; text-align: center"><span class="pt">#TechUpdate · Fallback automático de depósitos</span><span class="en">#TechUpdate · Automatic deposit fallback</span></p>
-</div>
-<div style="padding: 24px; border-radius: 16px; background: #14141A; border: 1px solid rgba(237,237,242,0.1)">
-<img src="assets/d3d7c1e32411482c12a9e25a51996eb2.png" alt="Newsletter Cactus Connection, versões mobile e desktop, com os indicadores ocultos" style="display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; border-radius: 8px">
-<p style="margin: 16px 0 0; font-size: 14px; color: #B5B5C2; text-align: center"><span class="pt">Newsletter Cactus Connection · mobile e desktop</span><span class="en">Cactus Connection newsletter · mobile and desktop</span></p>
-</div>
+<div class="lr-also">
+<figure class="lr-wide"><img src="assets/cf374f255cf77193dcd9e0038c750c5a.png" alt="Página inicial do site da Cactus Gaming: Solução All-in-One para operações de iGaming" loading="lazy"><figcaption><span class="pt">Site institucional</span><span class="en">Company website</span></figcaption></figure>
+<figure><img src="assets/04c1ad38fb51ff62be5f405356510efb.png" alt="Arte do Fallback automático de depósitos: mão robótica segurando um celular" loading="lazy"><figcaption><span class="pt">#TechUpdate · comunicado de produto</span><span class="en">#TechUpdate · product announcement</span></figcaption></figure>
+<figure><img src="assets/d3d7c1e32411482c12a9e25a51996eb2.png" alt="Newsletter Cactus Connection, versões mobile e desktop, com os indicadores ocultos" loading="lazy" style="object-position: top"><figcaption><span class="pt">Newsletter Cactus Connection</span><span class="en">Cactus Connection newsletter</span></figcaption></figure>
+<figure><img src="assets/9a74a74e6a5e089be45a10d9acb61f98.jpg" alt="Folder Cactus com tema da Copa do Mundo" loading="lazy"><figcaption><span class="pt">Folder com tema da Copa do Mundo</span><span class="en">World Cup–themed brochure</span></figcaption></figure>
+<figure><video src="assets/5e30c92d7a0d111ee4682a86adbce3cf.mp4" poster="assets/44050e196028f6db802713ad374b3025.jpg" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-label="Vídeo do balão da Cactus sendo inflado"></video><figcaption><span class="pt">Balão da marca em eventos</span><span class="en">Brand balloon at events</span></figcaption></figure>
 </div>
 </section>
-
-<!-- IMPRESSOS -->
-<section style="max-width: 1360px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px; border-bottom: 1px solid rgba(237,237,242,0.2); padding-bottom: 20px">
-<h2 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 48px); letter-spacing: -0.02em"><span class="pt">Material impresso</span><span class="en">Print</span></h2>
-<p style="margin: 0; max-width: 440px; font-weight: 300; color: #C4C4CF"><span class="pt">Folder institucional com tema da Copa do Mundo, apresentando a plataforma, os diferenciais e a tecnologia da Cactus.</span><span class="en">A World Cup–themed corporate brochure presenting the Cactus platform, its differentiators and its technology.</span></p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
-<img src="assets/9a74a74e6a5e089be45a10d9acb61f98.jpg" alt="Folder Cactus, lado externo: Sua operação está pronta para a Copa do Mundo?" style="display: block; width: 100%; height: auto; border-radius: 16px">
-<img src="assets/ad1ccf1b84ed06ffe2310513dbe5dd93.jpg" alt="Folder Cactus, lado interno com Gestão 360, Tecnologia e diferenciais" style="display: block; width: 100%; height: auto; border-radius: 16px">
-</div>
-</section>
-
-<!-- EVENTOS -->
-<section style="max-width: 1360px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px; border-bottom: 1px solid rgba(237,237,242,0.2); padding-bottom: 20px">
-<h2 style="margin: 0; font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 48px); letter-spacing: -0.02em"><span class="pt">Marca em eventos</span><span class="en">Brand at events</span></h2>
-<p style="margin: 0; max-width: 440px; font-weight: 300; color: #C4C4CF"><span class="pt">O cacto da Cactus ganhou escala real num balão personalizado, levando a identidade da marca para fora das telas.</span><span class="en">The Cactus cactus went life-size on a custom hot-air balloon, taking the brand identity off the screen.</span></p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: stretch">
-<img src="assets/9a8da71123a0a1146e8cf3190d5f5024.png" alt="Balão de ar quente verde com o cacto amarelo da Cactus sobre uma praça" style="display: block; width: 100%; height: 100%; min-height: 420px; object-fit: cover; border-radius: 16px">
-<video src="assets/5e30c92d7a0d111ee4682a86adbce3cf.mp4" poster="assets/44050e196028f6db802713ad374b3025.jpg" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-label="Vídeo do balão da Cactus sendo inflado" style="display: block; width: 100%; height: 100%; min-height: 420px; object-fit: cover; border-radius: 16px; background: #14141A"></video>
-</div>
-</section>
-
-<!-- RESULTADOS -->
-
 
 <!-- PRÓXIMO -->
 <footer style="max-width: 1360px; margin: 0 auto; padding: 120px 24px 64px">
